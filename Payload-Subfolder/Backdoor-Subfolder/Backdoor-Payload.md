@@ -74,6 +74,10 @@ The video is produced by @Seytonic, you should check out his youtube channel wit
 6. To fire up the covert channel HID backdoor, issue the command `FireStage1`
 7. After the target connected back, enter `shell` to create a remote shell through the covert channel
 
+**Detailed explanation of every command can be found in [[Backdoor Commands]]**
+
 # Currently missing features
 
 - Run TCP sockets through the HID channel. Yes, it would be really nice to have a SOCKS4a or SOCKS5 listening on P4wnP1, tunneling comms through the target client. I'm not sure when this will get done, as this PoC project consumed far too much time. But hey, the underlying communication layers are prepared to handle multiple channels and as far as I know, you're staring at the source code, right now!
+
+
