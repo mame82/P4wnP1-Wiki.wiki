@@ -23,9 +23,16 @@ can be either true or false
 _Note:_ Since P4wnP1 is limited to USB 2.0 speeds, the reported internet speed is only 450 Mbit/s max.
 You can use [this](https://github.com/mame82/ratepatch#bitrate-patch-for-p4wnp1) kernel Patch to maximize reported Internet speeds to 20Gbit/s (RNDIS) and 4Gbit/s (ECM)
 ### **USE_HID**
-**defines if the Pi should act as keyboard/mouse.**  
-can be either true or false; Mouse support maybe coming in the future.
-### TODO: **USE_RAWHID**, **USE_RAWHID_FULLDUPLEX**
+**defines if the Pi should act as keyboard.**  
+can be either true or false; can be used in combination with USE_HID_MOUSE.
+### **USE_HID_MOUSE**
+**defines if the Pi should act as mouse.**  
+can be either true or false; can be used in combination with USE_HID.
+### **USE_RAWHID**
+**defines if the covert HID channel is enabled.**
+Used for bidirectional communication between P4wnP1 and Backdoor-Agent.
+### **USE_RAWHID_FULLDUPLEX**
+_Deprecated_
 ### **USE_UMS**
 **defines if the pi should act as a mass storage unit**  
 can be either true or false  
