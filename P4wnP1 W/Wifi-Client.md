@@ -3,7 +3,7 @@ P4wnP1 starts an Accesspoint by default. Which is desired on most cases when on 
 1. Easy update of P4wnP1 and Raspbian.
 2. Forwarding requests from the target machine.
 3. Extending the wifi distance by using a stronger accesspoint as router
-4. [[AutoSSH integration]] for automatic reverse connections.
+4. [[AutoSSH integration|AutoSSH]] for automatic reverse connections.
 
 The client setting can be configured in the `setup.cfg` in the P4wnP1 root directory:
 

@@ -28,7 +28,7 @@ P4wnP1 is a highly customizable USB attack platform, based on a low cost Raspber
 * **[[Bash based payload scripts|Module development]]** | See `payloads/` subfolder for examples example
 * **[[Responder|Windows-10-Lockpicker#attack-chain-short-summary]]**
 * **[[John the Ripper Jumbo|Windows-10-Lockpicker#attack-chain-short-summary]]** | Pre-compiled version ready to go
-* **[[AutoSSH integration|Refrence]]** | For easy reverse ssh tunnels
+* **[[AutoSSH integration|AutoSSH]]** | For easy reverse ssh tunnels
 * **[[Auto attack|Refrence]]** | P4wnP1 automatically boots to standard shell if an OTG adapter is attached
 * **[[LED state feedback|Refrence]]** | with a simple bash command (`led_blink`)
 * **[[Advanced Features|Advanced Features]]**
