@@ -33,7 +33,9 @@ P4wnP1 is a highly customizable USB attack platform, based on a low cost Raspber
 * **[[LED state feedback|Refrence]]** | with a simple bash command (`led_blink`)
 * **[[Advanced Features|Advanced Features]]**
 
+### Communication
 
+![Diagramm](https://user-images.githubusercontent.com/13119970/30510901-d2ad38e6-9acd-11e7-8751-93f592de8d3f.jpg)
 ### Feature Comparison with BashBunny
 
 Some days after initial P4wnP1 release, Hak5's BashBunny was announced (and ordered by myself). Here's a little feature comparison:
@@ -67,7 +69,7 @@ SumUp: BashBunny is directed to easy usage, but costs 20 times as much as the ba
 ### Credits to
 
 -    [[Seytonic|https://www.youtube.com/channel/UCW6xlqxSY3gGur4PkGPEUeA]], youtube channel on hacking and hardware projects
--    Rogan Dawes, Sensepost, core developer of Universal Serial Abuse - [[USaBUSe|https://github.com/sensepost/USaBUSe]] 
+-    Rogan Dawes, Sensepost, core developer of Universal Serial Abuse - [[USaBUSe|https://github.com/sensepost/USaBUSe]]
 -    Samy Kamkar, [[PoisonTap|https://github.com/samyk/poisontap]]
 -    Rob ‘[[MUBIX|https://github.com/mubix]]’ Fuller, [[“Snagging creds from locked machines”|https://room362.com/post/2016/snagging-creds-from-locked-machines/]]
 -    Laurent Gaffie (lgandx), [[Responder|https://github.com/lgandx/Responder]]
