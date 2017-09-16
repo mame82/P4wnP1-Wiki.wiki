@@ -59,4 +59,53 @@ TODO
 if this is not set to the country you are currently in, you may be using banned bands or not using bands you are allowed to use.
 
 ***
-### I don't know when I be able to finish this. Feel free to add further documentation
+### **WIFI_ACCESSPOINT**
+**defines if an accesspoint should be started**
+can be either true or false
+
+### **WIFI_ACCESSPOINT_NAME**
+**defines the name as which P4wnP1 will appear**
+can be a string
+
+### **WIFI_ACCESSPOINT_PSK**
+**defines the password of the AP**
+can be a string
+
+### **WIFI_ACCESSPOINT_IP**
+**defines the IP P4wnP1 will be accessible from the target**
+can be a normal IP-address
+
+### **WIFI_ACCESSPOINT_NETMASK**
+**defines the Netmask**
+can be a regular netmask
+
+### **WIFI_ACCESSPOINT_DHCP_RANGE**
+**defines a the range of possible IP addresses assigned via DHCP**
+can be a two IP-addresses seperated by a comma.
+
+### **WIFI_ACCESSPOINT_HIDE_SSID**
+**defines if the WIFI_ACCESSPOINT_NAME is hidden**
+might evade suspicious network admins that like to watch their wireless infrastructure :-)
+
+***
+### **WIFI_CLIENT**
+**defines if P4wnP1 should try to connect to an already existing WiFi**
+can be true or false; will fall back into AP mode if WIFI_ACCESSPOINT is true
+
+### **WIFI_CLIENT_SSID**
+**Name of the target network to connect to**
+
+### **WIFI_CLIENT_PSK**
+**Passphrase of the target network to connect to**
+
+***
+### **lang**
+**defines the default language**
+gets overridden in most payloads; so be aware that the language might got reset by the used payload.
+
+### **HID_KEYBOARD_TEST**
+**test if keyboard driver got installed and is ready to be used**
+calls callback 'onKeyboardUp' afterwards; mostly there to provide a default if not set explicitly in payload.
+
+***
+Feel free to write the AutoSSH part. I'll have to do some research until I'll be able to write documentation on that.
