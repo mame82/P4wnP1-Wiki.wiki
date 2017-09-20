@@ -1,10 +1,4 @@
 
-# TODO
----
-look at `_Sidebar.md` to for Todo list
-I would put everything into one file and link in the sidebar via (idk. the proper term) `page#heading`
----
-
 **Every listed command is Operating System independent and is accessible from the payload, as well as the commandline.**
 
 Every command takes input from stdin which enables a number of ways they can be used.
