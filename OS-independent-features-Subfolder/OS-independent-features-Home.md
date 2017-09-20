@@ -13,14 +13,14 @@ Every command takes input from stdin which enables a number of ways they can be 
 This is called a [here-doc](http://tldp.org/LDP/abs/html/here-docs.html).
 
 ## RawOut
-`outhid`
+`outhid`  
 Pipe ASCII into this command to output via HID keyboard on target
 The output keyboard layout is derived from the "lang" option (Keyboard config)
 Note: A newline character (ASCII 0x0A) is interpreted as RETURN key
 outhid only works if USE_HID=true
 
 ## DuckyScript
-`duckhid`
+`duckhid`  
 Pipe [DuckyScript](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckyscript) into this command to output via HID keyboard on target
 The output keyboard layout is derived from the "lang" option (Keyboard config)
 duckhid only works if USE_HID=true
@@ -28,7 +28,7 @@ duckhid only works if USE_HID=true
 ## MouseScript
 **Selfmade DuckyScript-Style language**
 ### MOVE
-`MOVE [x] [y]`
+`MOVE [x] [y]`  
 accept relative movement values between -127 and 127
 the values represent how many mouseunits the pointer should been moved
 how many pixels the pointer moves on screen depends on system settings (DPI, mouse acceleration, screeen resolution)
@@ -42,13 +42,13 @@ on diagonal movement (longer way in same time)
 the advantage of using MOVE is that it is fast (in its limited range) and works out quite well for horizontal/vertical moves
 
 ### MOVESTEPPED
-`MOVESTEPPED [x] [y]`
+`MOVESTEPPED [x] [y]`  
 does the same as MOVE but isn't limited to the 127 limit
 advantage: returning to the origin with high precision is possible
 disadvantage: much slower, as many status updates are needed to move to the final coordinate
 
 ### MOVETO
-`MOVETO [x] [y]`
+`MOVETO [x] [y]`  
 utilizes absolute instead of relative coordinates.
 MOVETO uses float values between 0.0 and 1.0 on both, the x and the y axis
 positioning could be done accurately, precision is at 15 bit (float is internally represented by values between
@@ -63,7 +63,7 @@ on most OS'es except Windows, this test shouldn't produce a mouse movement. If i
 positioning is supported
 
 ### CLICK
-`CLICK [btn1] [btn2] [btn3]`
+`CLICK [btn1] [btn2] [btn3]`  
 clicks the respective button one time ("1" for click, "0" for don't click)
 Example for left click:
   CLICK 1 0 0
@@ -71,11 +71,11 @@ Example for right click:
   CLICK 0 1 0
 
 ### DOUBLECLICK
-`DOUBLECLICK [btn1] [btn2] [btn3]`
+`DOUBLECLICK [btn1] [btn2] [btn3]`  
 like CLICK, but double clicks
 
 ### BUTTONS
-`BUTTONS [btn1] [btn2] [btn3]`
+`BUTTONS [btn1] [btn2] [btn3]`  
 this command is used, if a button state should be kept during movement (drag while button down)
 Example for relative movement with button pressed:
      BUTTONS 0 0 0        # release all buttons
@@ -86,9 +86,9 @@ Example for relative movement with button pressed:
      BUTTONS 0 0 0        # release all buttons
 
 ### DELAY
-`DELAY [milliseconds]`
+`DELAY [milliseconds]`  
 pauses the execution for the specified amount of milliseconds
 
 ### UPDATE
-`UPDATE`
+`UPDATE`  
 pushes the changes to the mouse instantly but is not needed since every function calls it anyways.
