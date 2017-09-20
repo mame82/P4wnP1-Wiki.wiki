@@ -1,14 +1,15 @@
 # P4wnP1 more advanced features (excerpt)
 
 
-### Advanced HID Keyboard Features
+### Advanced HID Features
 
 -   Keyboard payloads could be **triggered by targets main keyboard LEDs** (NUMLOCK, CAPSLOCK and SCROLLLOCK)
 -   **dynamic payload branching** based on LED triggers
--   Supports **DuckyScript** (see hid_keyboard2.txt payload for an advanced example)
+-   Supports **DuckyScript** (see [hid_keyboard2.txt](payloads/hid_keyboard2.txt) payload for an advanced example)
 -   Supports **raw ASCII Output via HID Keyboard** (could be used to print out character based files via keyboard, like `cat /var/log syslog | outhid`)
 -   **Multi Keyboard language layout support** (no need to worry about target language when using HID commands)
 -   Output starts when target keyboard driver is loaded (no need for manual delays, `onKeyboardUp` callback could be used in payloads)
+-   Supports **[[MouseScript|OS Independent Features Home#mousescript]]**
 
 
 ### Advanced Network Features
@@ -27,10 +28,9 @@
 	- **onKeyboardUp** (when keyboard driver installation on target has finished and keyboard is usable)
 	- **onLogin** (when a user logs in to P4wnP1 via SSH)
 - configuration can be done globally (`setup.cfg`) or overwritten per payload (if the same parameter is defined in the payload script)
-- settings include: 
+- settings include:
     - USB config (Vendor ID, Product ID, **device types to enable** ...)
     - WiFi config (SSID, password ...)
 	- HID keyboard config (**target keyboard language** etc.)
 	- Network and DHCP config
 	- **Payload Selection**
-

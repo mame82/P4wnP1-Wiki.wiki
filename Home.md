@@ -21,7 +21,7 @@ P4wnP1 is a highly customizable USB attack platform, based on a low cost Raspber
 * **[[USB device|Refrence??????????]]** | Works with Windows Plug and Play support
 	* Device Types:
 	* **HID covert channel communication device** | [[Frontdoor|Frontdoor Payload]]/[[Backdoor|Backdoor Payload]]
-	* **[[HID Keyboard|Advanced Features#Advanced HID Keyboard Features]]**
+	* **[[HID Keyboard/Mouse|Advanced Features#Advanced HID Features]]**
 	* **[[USB Mass storage|Advanced Features]]** | Currently only in demo setup with 128 Megabyte drive
 	* **[[RNDIS|Advanced Features#Advanced Network Features]]** | Windows Networking
 	* **[[CDC ECM|Advanced Features]]** | MacOS / Linux Networking
