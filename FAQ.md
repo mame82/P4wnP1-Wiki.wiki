@@ -62,7 +62,7 @@ If these things still bring no result, you can try:
 
 * Running `sudo python /home/pi/P4wnP1/hidtools/backdoor/P4wnP1.py` to see if it starts at all.
 * Checking in the DuckyScripts/ folder to see if there are files in it. If not, you need to clone recursively.
-* Reinstall everything from scratch, new raspbian image and everything. 
+* Reinstall everything from scratch, new raspbian image and everything.
 
 ### Is it possible to change the network settings?
 #### Yes
@@ -70,20 +70,20 @@ In setup.cfg, you will find a header called Wifi options, all of the wireless se
 
 ### If I close the server is there a way to reopen it?
 #### Yes
-Rather than closing the server, simply disconnect it with `ctrl+a` followed by `d` to detach the screen.  Run `sudo -d -r` to re attach it to the terminal.
+Rather than closing the server, simply disconnect it with `ctrl+a` followed by `d` to detach the screen.  Run `screen -d -r` to re attach it to the terminal.
 
 ### Will the backdoor payload work on a locked machine?
 #### No
 The backdoor payload will only work on an unlocked (logged in) box. However, you can use the Windows 10 lockpicker payload to solve the locked problem.
 
-### What's the difference between this and an ordinary BadUSB? 
+### What's the difference between this and an ordinary BadUSB?
 That is a really good question. Karsten Nohl was the first using the term "BadUSB". What he described (or showed) was that ordinary commercial USB devices could be reprogrammed to make them act differently. Thus it was possible to mod a normal USB flash drive (with PHISON controller) into an USB keyboard, running keyboard attacks. But the concept wasn't all about keyboards. In fact one could reprogram a vulnerable USB device to be anything, as long as it is defined in the USB specs (and one is able to reverse and modify a firmware based on an Intel 8051 derivate).
 So the more precise question should be: "What's the difference between this and an ordinary RubberDucky attack?"
 
 ### What's the difference between this and an ordinary RubberDucky attack?
 The backdoor payload does the same as a RubberDucky attack. The difference is that you can launch keyboard attacks from a WiFi based custom SSH shell on demand. The target sees only two HID devices, no other USB hardware.
 From the moment you use the `FireStage1` command things change a bit:
-As stated there are two HID devices. The first one is a HID keyboard (used to carry out the keyboard attacks). The second HID device is a GENERIC HID device. The `FireStage1` command uses the keyboard device, to type out code building up a sort of protocol stack. This protocol stack is used to communicate with P4wnP1 via the second HID device. 
+As stated there are two HID devices. The first one is a HID keyboard (used to carry out the keyboard attacks). The second HID device is a GENERIC HID device. The `FireStage1` command uses the keyboard device, to type out code building up a sort of protocol stack. This protocol stack is used to communicate with P4wnP1 via the second HID device.
 
 To be more precise:
 The shell that spawns using the `shell` command doesn't use a network connection, a serial port or any other communication device. It is based on a pure Human Interface Device. Now try to explain to your firewall to block this communication channel (this isn't socket based). Or try to explain to your endpoint protection to block USB HID devices and say goodbye to all kinds of controllers using this standard. I guess the difference becomes clear!
