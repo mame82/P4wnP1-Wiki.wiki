@@ -8,7 +8,7 @@ When P4wnP1 configures the different gadgets, it looks at the variables defined 
 When running through this routine, P4wnP1 uses `declare -f <callback function> > /dev/null && <callback function>` to determine if `callback function` is defined and executes it when it is.  
 Available callbacks are (listed by their usual sequence of execution:
 1. onNetworkUp (gets called when the target connected to the interface)
-2. onTargetGotIP (gets called when the target got an IP-address assigned by the P4wnP1
+2. onTargetGotIP (gets called when the target got an IP-address assigned by the P4wnP1)
 3. onKeyboardUp (gets called when the target finished installing the driver)
 4. onLogin (gets called when somebody ssh's into P4wnP1)  
 
