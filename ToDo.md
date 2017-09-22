@@ -7,3 +7,5 @@
 * [[ToDo about the process of contributing|Other ways to contribute]]
 * [[add WPAD_ENTRY explanation|Setup.cfg]]
 * [[setup process for AutoSSH|AutoSSH]]
+* Doc on Bluetooth PAN feature (hasn't been tested by any of the wiki-authors)
+* More infos on installing P4wnP1
