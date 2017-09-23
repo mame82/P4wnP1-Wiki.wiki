@@ -1,6 +1,6 @@
 # Getting started
 
-The default payload (payloads/network_only.txt) makes the Pi accessible via Ethernet over USB and WiFi.
+The default payload (payloads/network_only.txt) makes the Pi accessible via Ethernet over USB, WiFi (and Bluetooth?).
 You could SSH into P4wnP1
 
 via USB
