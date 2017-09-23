@@ -13,6 +13,10 @@ or via WiFi
 	Network name: P4wnP1
 	Key: MaMe82-P4wnP1
 
+or via Bluetooth PAN
+
+  TODO
+
 
 From there you could alter `setup.cfg` to change the current payload (`PAYLOAD` parameter) and keyboard language (`LANG` parameter).
 
