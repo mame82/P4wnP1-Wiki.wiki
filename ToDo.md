@@ -10,4 +10,4 @@
 * Doc on Bluetooth PAN feature (hasn't been tested by any of the wiki-authors)
 * More infos on installing P4wnP1
 * add missing reference in Contributing.md
-* 
+* finish Bluetooth doc in [[Getting Started]]
