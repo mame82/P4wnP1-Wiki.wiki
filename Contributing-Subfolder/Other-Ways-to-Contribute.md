@@ -7,8 +7,8 @@ There are several things that need to be done:
 
 ## Styleguide
 This repo uses the default github-webinterface characters for styling
-* \`code\` singleline code
-* \`\`\`multiline code\`\`\` multiline code
+* \`[code]\` singleline code
+* \`\`\`[multiline code]\`\`\` multiline code
 * `*` unordered lists
 * `-` unordered list indent
 * `1.` ordered list
@@ -30,5 +30,5 @@ _video-link_ is the link to the video   `https://www.youtube.com/watch?v=<video_
 **video_id** is the part after _?v=_ in every   video link.  
 Example:  
 `[![P4wnP1 LockPicker demo youtube](https://img.youtube.com/vi/iZXNQNIpm7s/0.jpg)](https://www.youtube.com/watch?v=iZXNQNIpm7s)`  
-will be:
+will be rendered to:  
 [![P4wnP1 LockPicker demo youtube](https://img.youtube.com/vi/iZXNQNIpm7s/0.jpg)](https://www.youtube.com/watch?v=iZXNQNIpm7s)
