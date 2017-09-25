@@ -13,4 +13,32 @@ Available callbacks are (listed by their usual sequence of execution:
 4. onLogin (gets called when somebody ssh's into P4wnP1)  
 
 **Note:** This order isn't guaranteed since some functions are run asynchronously.  
+
+### Available utility functions:
+In addition to having the freedom of bash and 3rd party tools, P4wnP1 comes also in equipped with various functions to interface with its USB-Gadget abilities:
+* `duckhid`,`outhid` & `mousescript`
+  Detailed description [[here|OS independent features Home]]
+* `led_blink`
+  Usage: `led_blink <blink amount>`
+  Causes the Pi's onboard Led to blink <blink amount> times.
+  `led_blink 0`: Off
+  `led_blink 255`: On
+  `led_blink x` blink for x times.
+  blink-cycles are 0.3s long and pause is 0.8s long.
+
+### Available utility variables:
+* `WIFI` _bool_
+  determines if wlan0 interface is present (can be used to check if the Pi has wireless capabilities)
+* `WIFI_CLIENT_CONNECTION_SUCCESS` _bool_
+  determines if connecting as a wifi client went successful
+**Note:** These are supposed to be read-only and only accessible inside the callbacks since this might cause unexpected behavior in the boot process!
+
+* **Every setting in [[setup.cfg]]**
+  these are supposed to be overridden **outside** the callback functions, not during the boot process
+
+### Styleguide
+TODO
+
+
+
 `payload/template.txt` is a good place to start and it contains some further documentation.
